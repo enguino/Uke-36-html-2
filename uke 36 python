@@ -1,0 +1,11 @@
+
+min_forste_variabel = "Hello world!"
+
+print(min_forste_variabel)
+
+
+
+# Hva gjør denne koden?
+
+
+# Hva tror du skjer om man har mellomrom istedet for underscore i variabelnavnet?

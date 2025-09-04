@@ -1,0 +1,9 @@
+body {
+  padding: 25px;
+}
+
+.title {
+  color: #5C6AC4;
+  background: url("https://data.whicdn.com/images/197122776/original.gif") no-repeat fixed;
+  background-size: cover;
+}
